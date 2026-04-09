@@ -8,7 +8,7 @@ import { useCart } from "../../context/CartContext";
 import { useWishlist } from "../../context/WishlistContext";
 import { useAuth } from "../../context/AuthContext";
 
-import speedaf from "../../assets/delivery_company_img/Speedaf.png";
+import speedaf from "../../assets/delivery_company_img/speedaf.png";
 import tgg from "../../assets/delivery_company_img/TGG.png";
 import dellyman from "../../assets/delivery_company_img/dellyman.jpg";
 import gig from "../../assets/delivery_company_img/gig.jpeg";
