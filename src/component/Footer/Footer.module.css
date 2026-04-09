@@ -1,0 +1,134 @@
+.footer {
+  background-color: #0a0a0a;
+  color: #e0e0e0;
+  padding-top: 5rem;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  border-top: 1px solid #222;
+}
+
+.footerTop {
+  padding-bottom: 4rem;
+}
+
+.footerLogo {
+  max-width: 200px;
+  height: auto;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.footerDesc {
+  color: #a0a0a0;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 1rem;
+}
+
+.socialLinks a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.socialLinks a:hover {
+  background-color: #f09b11;
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(229, 62, 62, 0.3);
+}
+
+.footerWidgetTitle {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 1.8rem;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.footerWidgetTitle::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40px;
+  height: 2px;
+  background-color: #f09b11;
+}
+
+.footerList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerList li {
+  margin-bottom: 0.8rem;
+}
+
+.footerList a {
+  color: #a0a0a0;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+  display: inline-block;
+}
+
+.footerList a:hover {
+  color: #f09b11;
+  transform: translateX(5px);
+}
+
+.footerContactList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerContactList li {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 1.2rem;
+  color: #a0a0a0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.contactIcon {
+  color: #f09b11;
+  font-size: 1.2rem;
+  margin-right: 1rem;
+  margin-top: 0.2rem;
+  flex-shrink: 0;
+}
+
+.footerBottom {
+  background-color: #000000;
+  padding: 1.5rem 0;
+  border-top: 1px solid #111;
+}
+
+.footerBottom p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.paymentMethods {
+  color: #666;
+  font-size: 0.9rem;
+  font-weight: 500;
+}

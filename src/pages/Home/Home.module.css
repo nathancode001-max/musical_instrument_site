@@ -1,0 +1,125 @@
+.heroWrapper {
+  position: relative;
+  width: 100%;
+  height: 85vh;
+  background-color: #333; /* Default dark grey matching prototype vibe */
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.backgroundImg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  filter: brightness(0.6);
+}
+
+.heroContent {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+}
+
+.textContent {
+  max-width: 600px;
+  text-align: left;
+}
+
+.outlinedText {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: transparent;
+  -webkit-text-stroke: 2px #ffffff;
+  text-transform: uppercase;
+  margin: 0;
+  line-height: 1;
+}
+
+.mainHeading {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #f09b11; /* Prototype Yellow */
+  text-transform: uppercase;
+  margin: 0;
+  line-height: 1;
+  margin-bottom: 2rem;
+}
+
+.smallHeading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f09b11;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.bodyText {
+  font-size: 1.1rem;
+  color: #ffffff;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+  max-width: 450px;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.btnGold {
+  background-color: #f09b11;
+  color: #000;
+  border: none;
+  padding: 0.8rem 2.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btnTeal {
+  background-color: black;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 2.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btnGold:hover, .btnTeal:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 992px) {
+  .outlinedText, .mainHeading {
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroContent .container {
+    justify-content: center !important;
+  }
+  .textContent {
+    text-align: center;
+    max-width: 100%;
+  }
+  .outlinedText, .mainHeading {
+    font-size: 2.5rem;
+  }
+  .bodyText {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .buttonGroup {
+    justify-content: center;
+  }
+}

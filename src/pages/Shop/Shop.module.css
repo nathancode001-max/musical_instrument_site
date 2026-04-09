@@ -1,0 +1,79 @@
+/* Page base */
+.ShopPage {
+  background: #f2f2f2;
+}
+
+/* HERO SECTION */
+.shopHero {
+  height: 300px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: 0;
+}
+
+/* Base Image */
+.heroImg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+/* Dark overlay */
+.shopHero .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.shopHero h1 {
+  font-size: 270px;
+  color: white;
+  font-weight: bold;
+  letter-spacing: 5px;
+  position: relative;
+  z-index: 3;
+  margin: 0;
+}
+
+/* BODY SECTION */
+.shopBody {
+  margin-top: -100px;
+  /* pulls content into hero */
+  padding: 0 20px 40px;
+  position: relative;
+  z-index: 10;
+}
+
+/* White container box */
+.shopBox {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  /* max-width: 1200px; */
+  margin: auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+
+@media (max-width: 771px) {
+
+  .shopHero h1 {
+    font-size: 120px;
+  }
+
+}

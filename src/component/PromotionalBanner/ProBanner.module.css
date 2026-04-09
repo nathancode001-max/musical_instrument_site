@@ -1,0 +1,87 @@
+section{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* .bannerWrapper {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .bannerWrapper img {
+    width: 100%;
+    max-width: 350px;
+  } */
+
+  .bannerWrapper {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .bannerCard {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    height: 180px;
+  
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* Optional dark overlay for readability */
+  .bannerCard::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    border-radius: 8px;
+  }
+  
+  .overlay {
+    position: relative;
+    color: white;
+    text-align: center;
+    z-index: 1;
+  }
+  
+  .overlay h3 {
+    font-size: 30px;
+    margin-bottom: 5px;
+  }
+  
+  .overlay p {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  
+  .overlay button {
+    padding: 6px 12px;
+    border: none;
+    background: #f09b11;
+    color: white;
+    cursor: pointer;
+  }
+
+  .overlay button:hover {
+    opacity: 0.8;
+  }
+
+
+  @media (max-width: 771px) {
+    .overlay h3 {
+        font-size: 18px;
+        margin-bottom: 5px;
+      } 
+
+    .bannerWrapper {
+        flex-direction: column;
+      }
+  }

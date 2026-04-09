@@ -1,0 +1,1504 @@
+[
+    {
+        "id":  1,
+        "name":  "Acoustic Guitar",
+        "description":  "Premium dreadnought acoustic guitar with balanced tone and resonant warmth. Perfect for professionals and beginners alike.",
+        "price":  29999,
+        "originalPrice":  34999,
+        "rating":  5.0,
+        "reviews":  214,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/Acoustic_Guitar.jpg",
+        "category":  "Guitars",
+        "subCategory":  "Acoustic Guitars",
+        "accessories":  [
+                            "Guitar Strap",
+                            "Picks (x3)",
+                            "Gig Bag"
+                        ],
+        "variants":  {
+                         "Color":  [
+                                       "Natural",
+                                       "Sunburst",
+                                       "Black"
+                                   ],
+                         "Size":  [
+                                      "3/4",
+                                      "Full Size"
+                                  ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  2,
+        "name":  "Electric Guitar",
+        "description":  "Iconic solid body electric guitar, delivering crystal-clear clean tones and biting overdrive. Versatile for any genre.",
+        "price":  69999,
+        "rating":  5.0,
+        "reviews":  178,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Electric_Guitar.jpg",
+        "category":  "Guitars",
+        "subCategory":  "Electric Guitars",
+        "accessories":  [
+                            "Guitar Cable",
+                            "Picks (x3)",
+                            "Tremolo Bar"
+                        ],
+        "variants":  {
+                         "Color":  [
+                                       "Sunburst",
+                                       "Fiesta Red",
+                                       "Midnight Blue"
+                                   ],
+                         "Body Style":  [
+                                            "Solid Body",
+                                            "Semi-Hollow"
+                                        ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  3,
+        "name":  "Bass Guitar",
+        "description":  "Powerful 4-string bass guitar with deep, punchy tone and smooth playability. Essential for any rock or funk band.",
+        "price":  59999,
+        "originalPrice":  69999,
+        "rating":  4.8,
+        "reviews":  132,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Bass_Guitar.jpg",
+        "category":  "Guitars",
+        "subCategory":  "Bass Guitars",
+        "accessories":  [
+                            "Bass Cable",
+                            "Strap",
+                            "Gig Bag"
+                        ],
+        "variants":  {
+                         "Color":  [
+                                       "Black",
+                                       "Sunburst",
+                                       "Natural"
+                                   ],
+                         "Strings":  [
+                                         "4-String",
+                                         "5-String"
+                                     ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  4,
+        "name":  "Ukulele",
+        "description":  "Bright and cheerful 4-string ukulele with comfortable fretboard and warm tropical sound.",
+        "price":  12999,
+        "rating":  4.7,
+        "reviews":  305,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/Ukulele.jpg",
+        "category":  "Guitars",
+        "subCategory":  "Folk Strings",
+        "accessories":  [
+                            "Picks (x2)",
+                            "Clip-on Tuner",
+                            "Carrying Bag"
+                        ],
+        "variants":  {
+                         "Size":  [
+                                      "Soprano",
+                                      "Concert",
+                                      "Tenor"
+                                  ],
+                         "Color":  [
+                                       "Natural",
+                                       "Mahogany",
+                                       "White"
+                                   ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  5,
+        "name":  "Banjo",
+        "description":  "Classic 5-string banjo with bright, piercing tone perfect for bluegrass and folk music.",
+        "price":  35999,
+        "originalPrice":  42999,
+        "rating":  4.6,
+        "reviews":  89,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Banjo.jpg",
+        "category":  "Guitars",
+        "subCategory":  "Folk Strings",
+        "accessories":  [
+                            "Picks (x3)",
+                            "Strap",
+                            "Gig Bag"
+                        ],
+        "variants":  {
+                         "Strings":  [
+                                         "4-String",
+                                         "5-String"
+                                     ],
+                         "Finish":  [
+                                        "Natural",
+                                        "Walnut"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  6,
+        "name":  "Mandolin",
+        "description":  "Traditional mandolin with 8 paired strings, delivering crisp treble and excellent projection.",
+        "price":  28999,
+        "rating":  4.5,
+        "reviews":  74,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Mandolin.jpg",
+        "category":  "Guitars",
+        "subCategory":  "Folk Strings",
+        "accessories":  [
+                            "Picks (x3)",
+                            "Clip-on Tuner",
+                            "Soft Case"
+                        ],
+        "variants":  {
+                         "Style":  [
+                                       "A-Style",
+                                       "F-Style"
+                                   ],
+                         "Finish":  [
+                                        "Sunburst",
+                                        "Natural",
+                                        "Black"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  7,
+        "name":  "Sitar",
+        "description":  "Authentic Indian sitar with resonant sympathetic strings for traditional and world music.",
+        "price":  45999,
+        "originalPrice":  52999,
+        "rating":  4.7,
+        "reviews":  61,
+        "skillLevel":  "advanced",
+        "image":  "/images/products/Sitar.jpg",
+        "category":  "Guitars",
+        "subCategory":  "World Strings",
+        "accessories":  [
+                            "Plectrum",
+                            "Hard Case",
+                            "Cleaning Cloth"
+                        ],
+        "variants":  {
+                         "Size":  [
+                                      "Full Size",
+                                      "Student Size"
+                                  ],
+                         "Finish":  [
+                                        "Natural Teak",
+                                        "Rosewood"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  8,
+        "name":  "Grand Piano",
+        "description":  "Elegant grand piano with exceptional touch and a rich, resonant sound. A masterpiece for any home or studio.",
+        "price":  1250000,
+        "originalPrice":  1400000,
+        "rating":  4.9,
+        "reviews":  42,
+        "skillLevel":  "advanced",
+        "image":  "/images/products/Grand_Piano.jpg",
+        "category":  "Keyboards",
+        "subCategory":  "Digital Pianos",
+        "accessories":  [
+                            "Piano Bench",
+                            "Sustain Pedal",
+                            "Dust Cover"
+                        ],
+        "variants":  {
+                         "Finish":  [
+                                        "Polished Ebony",
+                                        "Polished White",
+                                        "Satin Mahogany"
+                                    ],
+                         "Size":  [
+                                      "5\u00277\"",
+                                      "6\u00271\"",
+                                      "7\u0027"
+                                  ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  9,
+        "name":  "Keyboard Synthesizer",
+        "description":  "Powerful 61-key workstation with high-quality sounds, versatile built-in effects, and an intuitive performance workflow.",
+        "price":  199999,
+        "rating":  4.8,
+        "reviews":  156,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Keyboard_Synthesizer.jpg",
+        "category":  "Keyboards",
+        "subCategory":  "Synthesizers",
+        "accessories":  [
+                            "Power Adapter",
+                            "USB Cable",
+                            "Sustain Pedal"
+                        ],
+        "variants":  {
+                         "Keys":  [
+                                      "49 Key",
+                                      "61 Key",
+                                      "76 Key"
+                                  ],
+                         "Color":  [
+                                       "Black",
+                                       "White"
+                                   ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  10,
+        "name":  "Keytar",
+        "description":  "Shoulder-worn keyboard with MIDI connectivity and expressive performance controls for modern musicians.",
+        "price":  149999,
+        "originalPrice":  169999,
+        "rating":  4.4,
+        "reviews":  93,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Keytar.jpg",
+        "category":  "Keyboards",
+        "subCategory":  "MIDI Controllers",
+        "accessories":  [
+                            "Shoulder Strap",
+                            "USB Cable",
+                            "Power Adapter"
+                        ],
+        "variants":  {
+                         "Color":  [
+                                       "Black",
+                                       "Red",
+                                       "White"
+                                   ],
+                         "Keys":  [
+                                      "32 Key",
+                                      "37 Key"
+                                  ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  11,
+        "name":  "Acoustic Drum Kit",
+        "description":  "Professional 5-piece acoustic drum set with premium cymbals and hardware. Designed for powerful punch and clarity.",
+        "price":  549999,
+        "originalPrice":  620000,
+        "rating":  5.0,
+        "reviews":  87,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Acoustic_Drum_Kit.jpg",
+        "category":  "Drum Kit",
+        "subCategory":  "Acoustic Drums",
+        "accessories":  [
+                            "Drumsticks (x2)",
+                            "Bass Pedal",
+                            "Hi-hat Stand"
+                        ],
+        "variants":  {
+                         "Configuration":  [
+                                               "5-Piece",
+                                               "7-Piece"
+                                           ],
+                         "Finish":  [
+                                        "Black",
+                                        "Natural Maple",
+                                        "Pearl White"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  12,
+        "name":  "Electronic Drum Set",
+        "description":  "Next-generation electronic drums with realistic mesh heads and a powerful sound module. Ideal for silent practice.",
+        "price":  389999,
+        "rating":  4.7,
+        "reviews":  119,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/Electronic_Drum_Set.jpg",
+        "category":  "Drum Kit",
+        "subCategory":  "Electronic Drums",
+        "accessories":  [
+                            "Drumsticks",
+                            "Power Adapter",
+                            "USB Cable"
+                        ],
+        "variants":  {
+                         "Pads":  [
+                                      "8 Pads",
+                                      "12 Pads"
+                                  ],
+                         "Color":  [
+                                       "Black",
+                                       "Silver"
+                                   ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  13,
+        "name":  "Bongos",
+        "description":  "Pair of hand drums with warm, resonant tones perfect for Latin and world music rhythms.",
+        "price":  19999,
+        "rating":  4.6,
+        "reviews":  163,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/Bongos.jpg",
+        "category":  "Drum Kit",
+        "subCategory":  "Percussion",
+        "accessories":  [
+                            "Carrying Bag",
+                            "Rubber Feet"
+                        ],
+        "variants":  {
+                         "Size":  [
+                                      "Standard",
+                                      "Compact"
+                                  ],
+                         "Finish":  [
+                                        "Natural",
+                                        "Sunburst"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  14,
+        "name":  "Congas",
+        "description":  "Professional 3-piece conga drum set with deep bass and bright treble tones for percussion ensembles.",
+        "price":  34999,
+        "originalPrice":  42999,
+        "rating":  4.7,
+        "reviews":  98,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Congas.jpg",
+        "category":  "Drum Kit",
+        "subCategory":  "Percussion",
+        "accessories":  [
+                            "Stand",
+                            "Carrying Bag"
+                        ],
+        "variants":  {
+                         "Configuration":  [
+                                               "2-Piece",
+                                               "3-Piece"
+                                           ],
+                         "Finish":  [
+                                        "Natural",
+                                        "Dark Walnut"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  15,
+        "name":  "Cajon",
+        "description":  "Wooden percussion box producing diverse rhythmic tones from bass to treble with fingertip control.",
+        "price":  12999,
+        "rating":  4.5,
+        "reviews":  201,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/Cajon.jpg",
+        "category":  "Drum Kit",
+        "subCategory":  "Percussion",
+        "accessories":  [
+                            "Seat Cushion",
+                            "Carrying Bag"
+                        ],
+        "variants":  {
+                         "Size":  [
+                                      "Standard",
+                                      "Mini"
+                                  ],
+                         "Finish":  [
+                                        "Natural",
+                                        "Mahogany",
+                                        "Black"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  16,
+        "name":  "Talking Drum",
+        "description":  "Pitch-controlled tension drum with distinctive talking tones used in African and world music.",
+        "price":  24999,
+        "rating":  4.6,
+        "reviews":  54,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Talking_Drum.jpg",
+        "category":  "Drum Kit",
+        "subCategory":  "Percussion",
+        "accessories":  [
+                            "Mallet",
+                            "Carrying Strap"
+                        ],
+        "variants":  {
+                         "Size":  [
+                                      "Small",
+                                      "Medium",
+                                      "Large"
+                                  ],
+                         "Finish":  [
+                                        "Natural",
+                                        "Painted"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  17,
+        "name":  "Tambourine",
+        "description":  "Hand-held percussion with jingle-ring accents, delivering bright, shimmering effects.",
+        "price":  8999,
+        "rating":  4.4,
+        "reviews":  287,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/Tambourine.jpg",
+        "category":  "Drum Kit",
+        "subCategory":  "Percussion",
+        "accessories":  [
+                            "Carrying Pouch"
+                        ],
+        "variants":  {
+                         "Type":  [
+                                      "With Head",
+                                      "Without Head"
+                                  ],
+                         "Color":  [
+                                       "Blue",
+                                       "Red",
+                                       "Natural"
+                                   ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  18,
+        "name":  "Gong",
+        "description":  "Large resonant bronze gong producing rich, sustaining tones for meditation and orchestral use.",
+        "price":  39999,
+        "originalPrice":  49999,
+        "rating":  4.8,
+        "reviews":  47,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/Gong.jpg",
+        "category":  "Drum Kit",
+        "subCategory":  "Percussion",
+        "accessories":  [
+                            "Mallet",
+                            "Hanging Stand"
+                        ],
+        "variants":  {
+                         "Size":  [
+                                      "18\"",
+                                      "22\"",
+                                      "28\""
+                                  ],
+                         "Finish":  [
+                                        "Bronze",
+                                        "Dark Hammered"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  19,
+        "name":  "Xylophone",
+        "description":  "Multi-colored wooden bars with mallets producing bright, clear tones perfect for beginners and professionals.",
+        "price":  22999,
+        "rating":  4.6,
+        "reviews":  172,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/Xylophone.jpg",
+        "category":  "Drum Kit",
+        "subCategory":  "Percussion",
+        "accessories":  [
+                            "2x Mallets",
+                            "Carrying Bag"
+                        ],
+        "variants":  {
+                         "Bars":  [
+                                      "13 Bars",
+                                      "17 Bars",
+                                      "25 Bars"
+                                  ],
+                         "Color":  [
+                                       "Multicolor",
+                                       "Natural"
+                                   ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  20,
+        "name":  "Marimba",
+        "description":  "Large-range wooden percussion instrument with warm resonance and expressive tonal range.",
+        "price":  89999,
+        "originalPrice":  109999,
+        "rating":  4.8,
+        "reviews":  63,
+        "skillLevel":  "advanced",
+        "image":  "/images/products/Marimba.jpg",
+        "category":  "Drum Kit",
+        "subCategory":  "Percussion",
+        "accessories":  [
+                            "4x Mallets",
+                            "Stand"
+                        ],
+        "variants":  {
+                         "Range":  [
+                                       "3 Octave",
+                                       "4 Octave",
+                                       "4.5 Octave"
+                                   ],
+                         "Finish":  [
+                                        "Rosewood",
+                                        "Padauk"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  21,
+        "name":  "Kalimba",
+        "description":  "African thumb piano with soothing, melodic tones and meditative quality. Portable and beginner-friendly.",
+        "price":  9999,
+        "rating":  4.7,
+        "reviews":  421,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/Kalimba.jpg",
+        "category":  "Drum Kit",
+        "subCategory":  "Percussion",
+        "accessories":  [
+                            "Tuning Hammer",
+                            "Carrying Pouch",
+                            "Notation Sticker"
+                        ],
+        "variants":  {
+                         "Keys":  [
+                                      "17 Keys",
+                                      "21 Keys"
+                                  ],
+                         "Material":  [
+                                          "Mahogany",
+                                          "Acrylic",
+                                          "Bamboo"
+                                      ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  22,
+        "name":  "Drum Machine",
+        "description":  "Programmable electronic drum machine with thousands of sounds and rhythm patterns.",
+        "price":  79999,
+        "originalPrice":  94999,
+        "rating":  4.7,
+        "reviews":  138,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Drum_Machine.jpg",
+        "category":  "Drum Kit",
+        "subCategory":  "Electronic Drums",
+        "accessories":  [
+                            "Power Adapter",
+                            "USB Cable",
+                            "Quick Start Guide"
+                        ],
+        "variants":  {
+                         "Pads":  [
+                                      "16 Pads",
+                                      "32 Pads"
+                                  ],
+                         "Color":  [
+                                       "Black",
+                                       "Silver"
+                                   ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  23,
+        "name":  "Professional Violin",
+        "description":  "Exquisitely crafted student violin with a brilliant tone, including carbon fiber bow and reinforced travel case.",
+        "price":  159999,
+        "originalPrice":  185500,
+        "rating":  5.0,
+        "reviews":  196,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Violin.jpg",
+        "category":  "String Instruments",
+        "subCategory":  "Orchestral Strings",
+        "accessories":  [
+                            "Carbon Fiber Bow",
+                            "Rosin",
+                            "Hard Case"
+                        ],
+        "variants":  {
+                         "Size":  [
+                                      "1/4",
+                                      "1/2",
+                                      "3/4",
+                                      "4/4"
+                                  ],
+                         "Finish":  [
+                                        "Antique Brown",
+                                        "Golden Yellow"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  24,
+        "name":  "Student Cello",
+        "description":  "Richly toned 4/4 cello outfit featuring an ebony fingerboard and hand-set purfling for an authentic classical experience.",
+        "price":  285999,
+        "rating":  4.9,
+        "reviews":  84,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Cello.jpg",
+        "category":  "String Instruments",
+        "subCategory":  "Orchestral Strings",
+        "accessories":  [
+                            "Fiberglass Bow",
+                            "Rosin",
+                            "Soft Case",
+                            "End Pin Stop"
+                        ],
+        "variants":  {
+                         "Size":  [
+                                      "1/2",
+                                      "3/4",
+                                      "4/4"
+                                  ],
+                         "Finish":  [
+                                        "Antique",
+                                        "Natural Spruce"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  25,
+        "name":  "Double Bass",
+        "description":  "Powerful 4/4 orchestral bass with deep, resonant tones and wide dynamic range.",
+        "price":  349999,
+        "originalPrice":  429999,
+        "rating":  4.9,
+        "reviews":  57,
+        "skillLevel":  "advanced",
+        "image":  "/images/products/Double_Bass.jpg",
+        "category":  "String Instruments",
+        "subCategory":  "Orchestral Strings",
+        "accessories":  [
+                            "Brazilwood Bow",
+                            "Rosin",
+                            "Padded Bag"
+                        ],
+        "variants":  {
+                         "Size":  [
+                                      "3/4",
+                                      "4/4"
+                                  ],
+                         "Finish":  [
+                                        "Dark Brown",
+                                        "Natural"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  26,
+        "name":  "Alto Saxophone",
+        "description":  "High-performance alto saxophone with precise intonation, perfect for jazz solos and orchestral performances.",
+        "price":  89999,
+        "rating":  5.0,
+        "reviews":  143,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Saxophone.jpg",
+        "category":  "Wind Instruments",
+        "subCategory":  "Woodwinds",
+        "accessories":  [
+                            "Mouthpiece",
+                            "3x Reeds",
+                            "Neck Strap",
+                            "Carrying Case"
+                        ],
+        "variants":  {
+                         "Finish":  [
+                                        "Lacquer Gold",
+                                        "Dark Lacquer",
+                                        "Silver Plated"
+                                    ],
+                         "Key":  [
+                                     "Eb",
+                                     "Bb"
+                                 ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  27,
+        "name":  "Tenor Saxophone",
+        "description":  "Rich and powerful tenor saxophone with warm tone ideal for jazz and contemporary music.",
+        "price":  99999,
+        "originalPrice":  119999,
+        "rating":  4.8,
+        "reviews":  112,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/saxophone.png",
+        "category":  "Wind Instruments",
+        "subCategory":  "Woodwinds",
+        "accessories":  [
+                            "Mouthpiece",
+                            "3x Reeds",
+                            "Neck Strap",
+                            "Carrying Case"
+                        ],
+        "variants":  {
+                         "Finish":  [
+                                        "Lacquer Gold",
+                                        "Dark Lacquer"
+                                    ],
+                         "Key":  [
+                                     "Bb"
+                                 ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  28,
+        "name":  "Silver Trumpet",
+        "description":  "Brilliant B-flat silver trumpet with smooth valves and a resonant projection, great for student and lead players.",
+        "price":  75999,
+        "originalPrice":  82000,
+        "rating":  4.8,
+        "reviews":  167,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/Trumpet.jpg",
+        "category":  "Wind Instruments",
+        "subCategory":  "Brass",
+        "accessories":  [
+                            "Valve Oil",
+                            "Mouthpiece",
+                            "Hard Case"
+                        ],
+        "variants":  {
+                         "Finish":  [
+                                        "Silver Plated",
+                                        "Gold Lacquer",
+                                        "Raw Brass"
+                                    ],
+                         "Key":  [
+                                     "Bb",
+                                     "C"
+                                 ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  29,
+        "name":  "Trombone",
+        "description":  "Warm and mellow tenor trombone with smooth slide action and authentic orchestral tone.",
+        "price":  85999,
+        "originalPrice":  99999,
+        "rating":  4.7,
+        "reviews":  79,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Trombone.jpg",
+        "category":  "Wind Instruments",
+        "subCategory":  "Brass",
+        "accessories":  [
+                            "Slide Cream",
+                            "Mouthpiece",
+                            "Hard Case"
+                        ],
+        "variants":  {
+                         "Type":  [
+                                      "Tenor",
+                                      "Bass"
+                                  ],
+                         "Finish":  [
+                                        "Yellow Brass",
+                                        "Rose Brass",
+                                        "Silver Plated"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  30,
+        "name":  "French Horn",
+        "description":  "Professional triple F, Bb, F French horn with hand-crafted precision and warm, mellow sound.",
+        "price":  95999,
+        "originalPrice":  119999,
+        "rating":  4.8,
+        "reviews":  68,
+        "skillLevel":  "advanced",
+        "image":  "/images/products/French_Horn.jpg",
+        "category":  "Wind Instruments",
+        "subCategory":  "Brass",
+        "accessories":  [
+                            "Valve Oil",
+                            "Mouthpiece",
+                            "Hard Case"
+                        ],
+        "variants":  {
+                         "Wrap":  [
+                                      "Kruspe Wrap",
+                                      "Geyer Wrap"
+                                  ],
+                         "Finish":  [
+                                        "Lacquer",
+                                        "Silver Plate"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  31,
+        "name":  "Tuba",
+        "description":  "Majestic CC tuba with powerful deep tones, essential for orchestras and brass ensembles.",
+        "price":  149999,
+        "originalPrice":  179999,
+        "rating":  4.8,
+        "reviews":  39,
+        "skillLevel":  "advanced",
+        "image":  "/images/products/Tuba.jpg",
+        "category":  "Wind Instruments",
+        "subCategory":  "Brass",
+        "accessories":  [
+                            "Mouthpiece",
+                            "Valve Oil",
+                            "Hard Case"
+                        ],
+        "variants":  {
+                         "Key":  [
+                                     "CC",
+                                     "Eb",
+                                     "BB"
+                                 ],
+                         "Finish":  [
+                                        "Lacquer",
+                                        "Silver Plate"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  32,
+        "name":  "Concert Flute",
+        "description":  "Nickel-silver concert flute with closed-hole keys, providing a bright tone and effortless response for learners.",
+        "price":  45999,
+        "rating":  4.6,
+        "reviews":  184,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/Flute.jpg",
+        "category":  "Wind Instruments",
+        "subCategory":  "Woodwinds",
+        "accessories":  [
+                            "Cleaning Rod",
+                            "Cloth",
+                            "Carrying Case"
+                        ],
+        "variants":  {
+                         "Holes":  [
+                                       "Closed Hole",
+                                       "Open Hole"
+                                   ],
+                         "Material":  [
+                                          "Nickel Silver",
+                                          "Sterling Silver"
+                                      ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  33,
+        "name":  "Clarinet",
+        "description":  "Bb clarinet with warm, mellow tone and responsive keywork for classical and contemporary music.",
+        "price":  55999,
+        "originalPrice":  64999,
+        "rating":  4.7,
+        "reviews":  141,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/Clarinet.jpg",
+        "category":  "Wind Instruments",
+        "subCategory":  "Woodwinds",
+        "accessories":  [
+                            "Mouthpiece",
+                            "3x Reeds",
+                            "Ligature",
+                            "Carrying Case"
+                        ],
+        "variants":  {
+                         "Key":  [
+                                     "Bb",
+                                     "A",
+                                     "Eb"
+                                 ],
+                         "Material":  [
+                                          "ABS Resin",
+                                          "Grenadilla Wood"
+                                      ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  34,
+        "name":  "Oboe",
+        "description":  "Professional oboe with refined tone production and expressive capabilities for orchestral performance.",
+        "price":  69999,
+        "originalPrice":  82999,
+        "rating":  4.7,
+        "reviews":  52,
+        "skillLevel":  "advanced",
+        "image":  "/images/products/Oboe.jpg",
+        "category":  "Wind Instruments",
+        "subCategory":  "Woodwinds",
+        "accessories":  [
+                            "2x Reed Sets",
+                            "Swab",
+                            "Hard Case"
+                        ],
+        "variants":  {
+                         "Keys":  [
+                                      "Conservatory System",
+                                      "Thumbplate System"
+                                  ],
+                         "Material":  [
+                                          "Grenadilla",
+                                          "Cocobolo"
+                                      ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  35,
+        "name":  "Bassoon",
+        "description":  "Deep, resonant double-reed bassoon with complex harmonic richness ideal for ensemble and solo work.",
+        "price":  119999,
+        "originalPrice":  149999,
+        "rating":  4.7,
+        "reviews":  44,
+        "skillLevel":  "advanced",
+        "image":  "/images/products/Bassoon.jpg",
+        "category":  "Wind Instruments",
+        "subCategory":  "Woodwinds",
+        "accessories":  [
+                            "Reed x2",
+                            "Swab",
+                            "Seat Strap",
+                            "Hard Case"
+                        ],
+        "variants":  {
+                         "Bore":  [
+                                      "Standard Bore",
+                                      "Long Bore"
+                                  ],
+                         "Material":  [
+                                          "Maple",
+                                          "Synthetic"
+                                      ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  36,
+        "name":  "Diatonic Harmonica",
+        "description":  "Classic 10-hole diatonic harmonica in the key of C, featuring airtight moisture-resistant resin for deep bluesy tones.",
+        "price":  15999,
+        "rating":  4.5,
+        "reviews":  319,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/Harmonica.jpg",
+        "category":  "Wind Instruments",
+        "subCategory":  "Harmonicas",
+        "accessories":  [
+                            "Carry Pouch",
+                            "Cleaning Cloth"
+                        ],
+        "variants":  {
+                         "Key":  [
+                                     "C",
+                                     "G",
+                                     "D",
+                                     "A"
+                                 ],
+                         "Type":  [
+                                      "Diatonic",
+                                      "Chromatic"
+                                  ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  37,
+        "name":  "Studio Microphone",
+        "description":  "Large-diaphragm condenser microphone capturing every nuance with surgical precision. Perfect for vocals and podcasts.",
+        "price":  129999,
+        "rating":  5.0,
+        "reviews":  267,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Microphone.jpg",
+        "category":  "Studio Equipment",
+        "subCategory":  "Microphones",
+        "accessories":  [
+                            "Shock Mount",
+                            "Pop Filter",
+                            "XLR Cable",
+                            "Carrying Pouch"
+                        ],
+        "variants":  {
+                         "Polar Pattern":  [
+                                               "Cardioid",
+                                               "Multi-Pattern"
+                                           ],
+                         "Connection":  [
+                                            "XLR",
+                                            "USB"
+                                        ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  38,
+        "name":  "Wireless Microphone System",
+        "description":  "Professional wireless microphone system with reliable transmission and crystal-clear sound for live performances.",
+        "price":  42999,
+        "originalPrice":  52999,
+        "rating":  4.8,
+        "reviews":  193,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Wireless_Microphone_System.jpg",
+        "category":  "Studio Equipment",
+        "subCategory":  "Microphones",
+        "accessories":  [
+                            "Receiver Unit",
+                            "Clip",
+                            "AA Batteries (x2)"
+                        ],
+        "variants":  {
+                         "Type":  [
+                                      "Handheld",
+                                      "Lavalier",
+                                      "Headset"
+                                  ],
+                         "Range":  [
+                                       "30m",
+                                       "60m",
+                                       "100m"
+                                   ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  39,
+        "name":  "Audio Interface",
+        "description":  "Professional 2x2 USB audio interface with crystal-clear preamps and high-resolution 24-bit/192kHz recording.",
+        "price":  149999,
+        "originalPrice":  165000,
+        "rating":  4.9,
+        "reviews":  312,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Audio_Interface.jpg",
+        "category":  "Studio Equipment",
+        "subCategory":  "Audio Interfaces",
+        "accessories":  [
+                            "USB Cable",
+                            "Quick Start Guide",
+                            "DAW Software License"
+                        ],
+        "variants":  {
+                         "Inputs":  [
+                                        "2-In/2-Out",
+                                        "4-In/4-Out",
+                                        "8-In/8-Out"
+                                    ],
+                         "Connection":  [
+                                            "USB-C",
+                                            "USB-A",
+                                            "Thunderbolt"
+                                        ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  40,
+        "name":  "MIDI Controller",
+        "description":  "Advanced MIDI controller with RGB pads and knobs for dynamic music production and live performance.",
+        "price":  49999,
+        "originalPrice":  59999,
+        "rating":  4.7,
+        "reviews":  229,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/MIDI_Controller.jpg",
+        "category":  "Studio Equipment",
+        "subCategory":  "Controllers",
+        "accessories":  [
+                            "USB Cable",
+                            "Power Adapter",
+                            "Software License"
+                        ],
+        "variants":  {
+                         "Pads":  [
+                                      "16 Pads",
+                                      "32 Pads"
+                                  ],
+                         "Keys":  [
+                                      "25 Key",
+                                      "49 Key",
+                                      "61 Key"
+                                  ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  41,
+        "name":  "Studio Monitors",
+        "description":  "Bi-amplified studio monitor speakers delivering flat, accurate frequency response for precise mixing and mastering.",
+        "price":  339999,
+        "rating":  4.8,
+        "reviews":  174,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Studio_Monitor_Speakers.jpg",
+        "category":  "Studio Equipment",
+        "subCategory":  "Studio Monitors",
+        "accessories":  [
+                            "Power Cable",
+                            "Foam Isolation Pads"
+                        ],
+        "variants":  {
+                         "Size":  [
+                                      "5\"",
+                                      "7\"",
+                                      "8\""
+                                  ],
+                         "Configuration":  [
+                                               "Single",
+                                               "Pair"
+                                           ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  42,
+        "name":  "Mixing Console",
+        "description":  "Professional-grade analog mixing console with multiple channels and advanced signal routing capabilities.",
+        "price":  279999,
+        "originalPrice":  339999,
+        "rating":  4.8,
+        "reviews":  88,
+        "skillLevel":  "advanced",
+        "image":  "/images/products/Mixing_Console.jpg",
+        "category":  "Studio Equipment",
+        "subCategory":  "Audio Interfaces",
+        "accessories":  [
+                            "Power Cable",
+                            "Rack Mount Kit",
+                            "User Manual"
+                        ],
+        "variants":  {
+                         "Channels":  [
+                                          "12 Channel",
+                                          "16 Channel",
+                                          "24 Channel"
+                                      ],
+                         "Type":  [
+                                      "Analog",
+                                      "Digital"
+                                  ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  43,
+        "name":  "PA System",
+        "description":  "Powerful public address system with dual speakers and mixer, perfect for venues and events.",
+        "price":  89999,
+        "originalPrice":  109999,
+        "rating":  4.7,
+        "reviews":  107,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/PA_System.jpg",
+        "category":  "Studio Equipment",
+        "subCategory":  "Studio Monitors",
+        "accessories":  [
+                            "Speaker Cables (x2)",
+                            "Power Cables",
+                            "Rack Bag"
+                        ],
+        "variants":  {
+                         "Power":  [
+                                       "500W",
+                                       "1000W",
+                                       "2000W"
+                                   ],
+                         "Configuration":  [
+                                               "2.0",
+                                               "2.1 with Subwoofer"
+                                           ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  44,
+        "name":  "DJ Controller",
+        "description":  "Professional 4-deck DJ controller with large jog wheels and comprehensive effects for seamless mixing.",
+        "price":  69999,
+        "originalPrice":  84999,
+        "rating":  4.8,
+        "reviews":  223,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/DJ_Controller.jpg",
+        "category":  "DJ Equipment",
+        "subCategory":  "Controllers",
+        "accessories":  [
+                            "USB Cable",
+                            "Software License",
+                            "Quick-Start Guide"
+                        ],
+        "variants":  {
+                         "Decks":  [
+                                       "2-Deck",
+                                       "4-Deck"
+                                   ],
+                         "Color":  [
+                                       "Black",
+                                       "Silver"
+                                   ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  45,
+        "name":  "DJ Mixer",
+        "description":  "High-quality digital DJ mixer with EQ controls and seamless crossfading capabilities.",
+        "price":  49999,
+        "originalPrice":  59999,
+        "rating":  4.7,
+        "reviews":  145,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/DJ_Mixer.jpg",
+        "category":  "DJ Equipment",
+        "subCategory":  "Mixers",
+        "accessories":  [
+                            "Power Adapter",
+                            "RCA Cables (x2)",
+                            "USB Cable"
+                        ],
+        "variants":  {
+                         "Channels":  [
+                                          "2-Channel",
+                                          "4-Channel",
+                                          "6-Channel"
+                                      ],
+                         "Color":  [
+                                       "Black",
+                                       "White"
+                                   ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  46,
+        "name":  "DJ Turntable",
+        "description":  "Professional belt-drive turntable with precise pitch control and durable construction for demanding DJ use.",
+        "price":  39999,
+        "originalPrice":  49999,
+        "rating":  4.7,
+        "reviews":  116,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/DJ_Turntable.jpg",
+        "category":  "DJ Equipment",
+        "subCategory":  "Turntables",
+        "accessories":  [
+                            "Stylus",
+                            "Slipmat",
+                            "Target Light",
+                            "RCA Cable"
+                        ],
+        "variants":  {
+                         "Drive":  [
+                                       "Belt Drive",
+                                       "Direct Drive"
+                                   ],
+                         "Color":  [
+                                       "Black",
+                                       "Silver",
+                                       "White"
+                                   ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  47,
+        "name":  "Amplifier Head",
+        "description":  "Compact high-wattage amplifier head with versatile tone shaping for guitar and bass applications.",
+        "price":  44999,
+        "originalPrice":  54999,
+        "rating":  4.6,
+        "reviews":  97,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Amplifier_Head.jpg",
+        "category":  "Amplifiers",
+        "subCategory":  "Guitar Amps",
+        "accessories":  [
+                            "Power Cable",
+                            "Footswitch",
+                            "Speaker Cable"
+                        ],
+        "variants":  {
+                         "Wattage":  [
+                                         "30W",
+                                         "50W",
+                                         "100W"
+                                     ],
+                         "Type":  [
+                                      "Solid State",
+                                      "Tube",
+                                      "Hybrid"
+                                  ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  48,
+        "name":  "Stage Lighting Controller",
+        "description":  "DMX lighting controller with advanced programming capabilities for professional stage productions.",
+        "price":  32999,
+        "originalPrice":  39999,
+        "rating":  4.6,
+        "reviews":  73,
+        "skillLevel":  "advanced",
+        "image":  "/images/products/Stage_Lighting_Controller.jpg",
+        "category":  "Lighting",
+        "subCategory":  "Controllers",
+        "accessories":  [
+                            "DMX Cable (x2)",
+                            "USB Drive",
+                            "User Manual"
+                        ],
+        "variants":  {
+                         "Channels":  [
+                                          "24 Channel",
+                                          "48 Channel",
+                                          "96 Channel"
+                                      ],
+                         "Type":  [
+                                      "Manual",
+                                      "Software-Controlled"
+                                  ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  49,
+        "name":  "Accordion",
+        "description":  "Full-keyboard accordion with rich, warm tone perfect for folk and world music traditions.",
+        "price":  99999,
+        "originalPrice":  129999,
+        "rating":  4.6,
+        "reviews":  81,
+        "skillLevel":  "intermediate",
+        "image":  "/images/products/Accordion.jpg",
+        "category":  "Keyboards",
+        "subCategory":  "Workstations",
+        "accessories":  [
+                            "Shoulder Straps",
+                            "Carrying Case",
+                            "Cleaning Cloth"
+                        ],
+        "variants":  {
+                         "Keys":  [
+                                      "26 Keys",
+                                      "34 Keys",
+                                      "41 Keys"
+                                  ],
+                         "Color":  [
+                                       "Black",
+                                       "Red",
+                                       "Pearl White"
+                                   ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  50,
+        "name":  "Harp",
+        "description":  "Classical concert grand harp with exceptional resonance and ethereal harmonic qualities.",
+        "price":  249999,
+        "originalPrice":  299999,
+        "rating":  4.8,
+        "reviews":  36,
+        "skillLevel":  "advanced",
+        "image":  "/images/products/harp.png",
+        "category":  "String Instruments",
+        "subCategory":  "Folk Strings",
+        "accessories":  [
+                            "Tuning Key",
+                            "Dust Cover",
+                            "Harp Cart"
+                        ],
+        "variants":  {
+                         "Strings":  [
+                                         "36 Strings",
+                                         "46 Strings"
+                                     ],
+                         "Finish":  [
+                                        "Natural Spruce",
+                                        "Antique Cherry",
+                                        "Black"
+                                    ]
+                     },
+        "stock":  22
+    },
+    {
+        "id":  51,
+        "name":  "Digital Piano",
+        "description":  "Elegant grand piano with exceptional touch and a rich, resonant sound. A masterpiece for any home or studio.",
+        "price":  1250000,
+        "originalPrice":  1400000,
+        "rating":  4.5,
+        "reviews":  189,
+        "skillLevel":  "beginner",
+        "image":  "/images/products/digital_pianos.jpg",
+        "category":  "Keyboards",
+        "subCategory":  "Digital Pianos",
+        "accessories":  [
+                            "Headphones",
+                            "Sustain Pedal",
+                            "Carrying Case"
+                        ],
+        "variants":  {
+                         "Key Counts":  [
+                                            "16 Key",
+                                            "88 Key"
+                                        ],
+                         "Finish":  [
+                                        "Black",
+                                        "White",
+                                        "Wood Grain"
+                                    ]
+                     },
+        "stock":  22
+    }
+]

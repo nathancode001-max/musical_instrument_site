@@ -1,0 +1,290 @@
+.bestSellersSection {
+  padding: 60px 0;
+  background-color: #eeeded;
+}
+
+/* Section Header Styling */
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.sectionHeader::before,
+.sectionHeader::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: #dee2e6;
+  margin: 0 20px;
+}
+
+.sectionTitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+/* Category Filter Bar */
+.filterBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #e9ecef;
+  padding-bottom: 10px;
+}
+
+.navTabs {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navLink {
+  text-decoration: none;
+  color: #6c757d;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.navLink:hover,
+.navLinkActive {
+  color: #333;
+}
+
+.navLinkActive::after {
+  content: "";
+  position: absolute;
+  bottom: -11px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #f09b11;
+}
+
+/* Product Card (Vertical Stacking Layout) */
+.productCard {
+  border: 1px solid #ced4da;
+  border-radius: 0.25rem;
+  background-color: #fff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  /* Stack image and info vertically */
+  transition: box-shadow 0.3s ease;
+  margin-bottom: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.productCard:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Wishlist Icon in Top-Left Corner */
+.wishlistBtn {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 5;
+  cursor: pointer;
+  font-size: 1.3rem;
+  color: #adb5bd;
+  transition: all 0.2s ease;
+  background: none;
+  border: none;
+  padding: 0;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wishlistBtn:hover {
+  color: #f09b11;
+}
+
+/* Image Section (Top of card) */
+.imageWrapper {
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background-color: #f8f9fa;
+}
+
+.productImage {
+  max-height: 180px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* Product Info Section (Bottom of card) */
+.productInfo {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Rating in Top-Right of Info Area */
+.ratingBox {
+  font-size: 0.85rem;
+  color: #4a5568;
+}
+
+.starIcon {
+  color: #f09b11;
+}
+
+
+.productName {
+  color: #1a202c;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+.description {
+  color: #4a5568;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  margin-top: 0.4rem;
+  margin-bottom: 0.8rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.price {
+  color: #1a202c;
+  font-weight: 800;
+  font-size: 1.1rem;
+  margin-bottom: 0;
+}
+
+/* Sale Badge - Positioned Top-Right */
+.saleBadge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #f09b11;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+  z-index: 5;
+  letter-spacing: 0.5px;
+}
+
+.priceContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.originalPrice {
+  color: #a0aec0;
+  text-decoration: line-through;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Add to Cart Pill Button */
+.addToCartBtn {
+  background-color: #1e2533;
+  color: #fff;
+  border-radius: 50px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.45rem 0.85rem;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  border: none;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.addToCartBtn:hover {
+  color: #fff;
+  opacity: 0.85;
+}
+
+.arrowIcon {
+  font-size: 1rem;
+}
+
+/* Horizontal Scroll Container */
+.scrollRow {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 1.25rem;
+  padding-bottom: 15px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Hide scrollbar for Chrome/Safari */
+.scrollRow::-webkit-scrollbar {
+  display: none;
+}
+
+/* Individual Card Wrapper for Horizontal Layout */
+.cardWrapper {
+  flex: 0 0 calc(25% - 1rem);
+  min-width: 280px;
+  scroll-snap-align: start;
+}
+
+.mbCustom {
+  margin-bottom: 1.5rem;
+}
+
+
+@media (max-width: 771px) {
+
+  /* Category Filter Bar */
+  .filterBar {
+    padding-bottom: 0px;
+    /* overflow-x: scroll; */
+  }
+
+  .scrollBtn {
+    display: none !important;
+  }
+
+  .navTabs {
+    display: flex;
+    min-width: 400px;
+  }
+
+  .navLink:hover,
+  .navLinkActive {
+    color: #f09b11;
+  }
+
+  .navLinkActive::after {
+    display: none !important;
+  }
+
+}

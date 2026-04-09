@@ -1,0 +1,104 @@
+.newsletterTestimonial{
+  display: flex;
+  width: 100%;
+  min-height: 250px;
+  font-family: sans-serif;
+}
+
+.newsletterLeft{
+  flex: 1;
+  background-color: #f09b11; /* red */
+  color: white;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.newsletterLeft h2 {
+  margin-bottom: 0.5rem;
+}
+
+.newsletterLeft p {
+  margin-bottom: 1rem;
+  text-align: center;
+  padding: 0px 80px;
+
+
+}
+
+
+
+.newsletterLeft form {
+  display: flex;
+  max-width: 500px;
+}
+
+.newsletterLeft input {
+  flex: 1;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 4px 0 0 4px;
+}
+
+.newsletterLeft button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: #000;
+  color: white;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+}
+
+.testimonialRight {
+    position: relative;        
+    flex: 1;
+    color: white;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  
+    background-size: cover;      
+    background-position: center; 
+    background-repeat: no-repeat;
+  }
+  
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.644); 
+    z-index: 1;
+  }
+  
+  .content {
+    position: relative; 
+    z-index: 2;
+  }
+  
+  .testimonialRight p {
+    font-style: italic;
+    margin-bottom: 1rem;
+  }
+  
+  .testimonialAuthor {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .testimonialAuthor img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+  }
+  
+  .testimonialAuthor .role {
+    font-size: 0.8rem;
+    opacity: 0.8;
+  }

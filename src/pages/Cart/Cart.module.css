@@ -1,0 +1,267 @@
+.cartContainer {
+  padding:  20px 0px;
+  background-color: white;
+  margin: 0;
+}
+
+
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 30px;
+  color: #1a1a1a;
+}
+
+.cartWrapper {
+  display: grid;
+  grid-template-columns: 1fr 450px;
+  gap: 40px;
+}
+
+/* LEFT SIDE: ITEMS */
+.itemList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cartItem {
+  display: grid;
+  grid-template-columns: 100px 1fr 120px 150px 40px;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  /* box-shadow: 0 4px 15px rgba(0,0,0,0.05); */
+  transition: transform 0.2s ease;
+  border: 1px rgb(211, 211, 211) solid ;
+
+}
+
+.cartItem:hover {
+  transform: translateY(-2px);
+}
+
+.itemImage {
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f9f9f9;
+}
+
+.itemImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.itemInfo h3 {
+  font-size: 1.1rem;
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.itemInfo p {
+  font-size: 0.9rem;
+  color: #777;
+  margin: 0;
+}
+
+.price {
+  font-weight: 600;
+  color: #333;
+}
+
+.quantityControls {
+  display: flex;
+  align-items: center;
+  border: 1px solid #eee;
+  border-radius: 25px;
+  padding: 2px;
+  width: fit-content;
+}
+
+.qtyBtn {
+  background: none;
+  border: none;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.qtyBtn:hover {
+  color: #f09b11;
+}
+
+.qtyValue {
+  min-width: 30px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: color 0.2s;
+}
+
+.removeBtn:hover {
+  color: #dc3545;
+}
+
+/* RIGHT SIDE: SUMMARY */
+.summarySection {
+  position: sticky;
+  top: 100px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  /* box-shadow: 0 10px 30px rgba(0,0,0,0.08); */
+  height: fit-content;
+  border: 1px rgb(211, 211, 211) solid ;
+
+}
+
+.summarySection h2 {
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f9f9f9;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  color: #555;
+  font-size: 1rem;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 2px solid #f9f9f9;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #1a1a1a;
+}
+
+.promoBox {
+  margin: 25px 0;
+  display: flex;
+  gap: 10px;
+}
+
+.promoInput {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.promoBtn {
+  background: #1a1a1a;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.checkoutBtn {
+  width: 100%;
+  padding: 18px;
+  background: #f09b11;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(240, 155, 17, 0.3);
+}
+
+.checkoutBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(240, 155, 17, 0.4);
+}
+
+.continueShopping {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #888;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+.continueShopping:hover {
+  color: #1a1a1a;
+}
+
+.paymentIcons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+  opacity: 0.5;
+}
+
+.paymentIcons i {
+  font-size: 1.5rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .cartWrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .title {
+    font-size: 1.8rem;
+  }
+  
+  .cartItem {
+    grid-template-columns: 80px 1fr 40px;
+    grid-template-rows: auto auto;
+    gap: 10px;
+  }
+
+  .itemImage {
+    grid-row: span 2;
+    width: 80px;
+    height: 80px;
+  }
+
+  .price {
+    grid-column: 2;
+  }
+
+  .quantityControls {
+    grid-column: 2;
+  }
+  
+  .removeBtn {
+    grid-column: 3;
+    grid-row: 1;
+  }
+}
